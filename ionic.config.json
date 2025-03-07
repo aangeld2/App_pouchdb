@@ -1,0 +1,7 @@
+{
+  "name": "Misgastos",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

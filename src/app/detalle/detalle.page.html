@@ -1,0 +1,23 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Detalles</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>{{ datos.titulo }}</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p><strong>Prioridad:</strong> {{ datos.type }}</p>
+      <p><strong>Estado:</strong> {{ datos.estado }}</p>
+      <p><strong>Fecha:</strong> {{ datos.fecha }}</p>
+      <p><strong>Descripción:</strong> {{ datos.descripcion }}</p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button (click)="cambiarEstado()" shape="round" [color]="datos.estado === 'Pendiente' ? 'success' : 'warning'">
+    {{ datos.estado === 'Pendiente' ? 'Marcar como Finalizado' : 'Marcar como Pendiente' }}
+  </ion-button>
+</ion-content>
